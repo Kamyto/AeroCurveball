@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0d0f12">
-<title>curveball</title>
+<title>Aero Curveball</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap" rel="stylesheet">
@@ -60,19 +60,21 @@ body.portrait #pBest{right:1rem;bottom:1rem;width:calc(50% - 1.4rem)}
 body.portrait .bonus{left:1rem!important;top:auto!important;bottom:1rem;width:calc(50% - 1.4rem)}
 body.portrait.touch #pauseBtn{top:auto;bottom:2.1rem;left:1.2rem;transform:none}
 body.portrait.touch .bonus{left:6.6rem!important;width:calc(50% - 7.4rem)}
-body.portrait .logo{font-size:7.4rem;margin-bottom:3rem}
-body.portrait .logo .ballico{width:4.8rem;height:4.8rem;margin-bottom:1.1rem}
+body.portrait .logo{font-size:5.6rem;margin-bottom:3rem}
+body.portrait .logo .ballico{width:3.6rem;height:3.6rem;margin:0 0 .8rem .4rem}
 
 /* ---------- screens ---------- */
 .screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(1.8rem);transition:opacity .32s ease,transform .32s ease;pointer-events:none}
 .screen.on{opacity:1;transform:none;pointer-events:auto}
 .veil{background:var(--veil)}
-.logo{font-weight:800;font-size:10.4rem;letter-spacing:-.03em;line-height:1;margin-bottom:4rem;display:flex;align-items:flex-end;position:relative}
+.logo{font-weight:800;font-size:7.6rem;letter-spacing:-.03em;line-height:1;margin-bottom:4rem;display:flex;align-items:flex-end;position:relative}
 .logo .word{background:linear-gradient(180deg,#ffffff 0%,#eef5fb 46%,#bcd1e3 54%,#e2edf6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .5rem 1.4rem rgba(0,0,0,.5));padding:0 .05em .08em}
 body.light .logo .word{background:linear-gradient(180deg,#66737f 0%,#424e5a 46%,#2b343d 54%,#4a5763 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .5rem 1.2rem rgba(60,80,100,.22))}
+.logo .word.aero{background:linear-gradient(180deg,#d6f2ff 0%,var(--accentHi) 46%,var(--accent) 54%,var(--accentHi) 100%);-webkit-background-clip:text;background-clip:text;margin-right:.02em}
+body.light .logo .word.aero{background:linear-gradient(180deg,#ffd9b0 0%,var(--accentHi) 46%,var(--accent) 54%,var(--accentHi) 100%);-webkit-background-clip:text;background-clip:text}
 .ballico{border-radius:50%;background:radial-gradient(circle at 34% 28%,#ffffff 0%,#d6f2ff 10%,var(--accentHi) 36%,var(--accent) 66%,#1f5f86 100%);box-shadow:inset 0 -.5rem 1rem rgba(0,0,0,.22),0 0 2.6rem rgba(63,159,214,.45)}
 body.light .ballico{background:radial-gradient(circle at 34% 28%,#ffffff 0%,#ffe7cf 10%,var(--accentHi) 36%,var(--accent) 66%,#a2531a 100%);box-shadow:inset 0 -.5rem 1rem rgba(0,0,0,.18),0 0 2.6rem rgba(240,144,63,.4)}
-.logo .ballico{width:6.6rem;height:6.6rem;margin:0 0 1.5rem .5rem;flex:none}
+.logo .ballico{width:4.9rem;height:4.9rem;margin:0 0 1.1rem .5rem;flex:none}
 .btns{width:34rem;display:flex;flex-direction:column;gap:1.2rem}
 .btn{height:5.8rem;border-radius:2.9rem;font-size:2.3rem;font-weight:800;display:flex;align-items:center;justify-content:center;gap:.8rem;transition:background .15s,color .15s,box-shadow .15s,transform .15s}
 .btn .sub{font-size:1.25rem;letter-spacing:.14em;opacity:.65;font-weight:800}
@@ -149,7 +151,7 @@ body.portrait #toast{bottom:12rem}
 <!-- main menu -->
 <div class="screen on" id="menu">
   <button class="nameplate glass" id="nameplate" data-nav="0" data-act="name">PLAYER</button>
-  <div class="logo"><span class="word">curveball</span><span class="ballico"></span></div>
+  <div class="logo"><span class="word aero">aero</span><span class="word">curveball</span><span class="ballico"></span></div>
   <div class="btns">
     <button class="btn glass" data-nav="1" data-act="play">Play</button>
     <button class="btn glass" data-nav="2" data-act="training">Training <span class="sub">SOLO</span></button>
