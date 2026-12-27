@@ -1,4 +1,4 @@
-<h1 align="center">Curveball</h1>
+<h1 align="center">Aero Curveball</h1>
 
 <p align="center">
   <img src="docs/menu.png" width="720" alt="Main menu">
@@ -13,7 +13,7 @@ Hit the ball down the corridor, move the paddle while you hit it to give it spin
 
 ## How to play
 
-**[Play it in the browser](https://kamyto.github.io/Curveball/)**, or download `index.html` and open it: there is nothing to install. An internet connection is needed, because the 3D engine and the font are loaded from the web.
+**[Play it in the browser](https://kamyto.github.io/AeroCurveball/)**, or download `index.html` and open it: there is nothing to install. An internet connection is needed, because the 3D engine and the font are loaded from the web.
 
 - **Aim**: where the ball meets the paddle decides its direction. The center sends it straight, the edges at an angle.
 - **Spin**: move the paddle while you hit the ball and it curves in flight. The faster the movement, the stronger the curve and the more points.
