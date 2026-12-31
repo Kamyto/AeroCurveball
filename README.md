@@ -59,3 +59,7 @@ Volume, difficulty (Easy, Normal, Hard), theme, paddle colors, FPS limit and bal
 Aero Curveball is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by the authors or publishers of the original *Curveball* or of Ultimate Curveball. Names and trademarks belong to their respective owners. The game is provided "as is", without warranty of any kind.
 
 The page loads Three.js from jsDelivr and the font from Google Fonts, so those services receive your IP address when you play.
+
+## License
+
+[MIT](LICENSE). Three.js and the font keep their own licenses.
